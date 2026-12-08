@@ -2,6 +2,8 @@
 
 # Hi, I'm Arman
 
+<img src="photo.jpg" alt="Arman Karapetian" width="170" align="right">
+
 I write backends in Go, mostly the kind where money moves and a message must arrive once, in order, and still be explainable a year later. I like systems that stay calm when things go wrong: clear transaction boundaries, idempotent consumers, and logs that tell the truth.
 
 Based in Limassol, Cyprus. Building software since 2020.
