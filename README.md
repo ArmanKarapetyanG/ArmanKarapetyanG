@@ -1,3 +1,5 @@
+![A gopher with a laptop by the fireplace](banner.png)
+
 # Hi, I'm Arman
 
 I write backends in Go, mostly the kind where money moves and a message must arrive once, in order, and still be explainable a year later. I like systems that stay calm when things go wrong: clear transaction boundaries, idempotent consumers, and logs that tell the truth.
@@ -7,6 +9,7 @@ Based in Limassol, Cyprus. Building software since 2020.
 ## What I'm working on
 
 **[Error Inspector](https://github.com/ArmanKarapetyanG/error-inspector)** is a recovery console for Kafka dead-letter queues: byte-exact storage in PostgreSQL, a transactional job queue, bulk resend with a fixed boundary, and a UI for the person who has to fix it. One command starts the whole thing.
+[Read the short tour](https://armankarapetyang.github.io/error-inspector/) or go straight to [the code](https://github.com/ArmanKarapetyanG/error-inspector).
 
 ## Where I've been
 
